@@ -1,4 +1,6 @@
-# QuorumVault
+> **Note:** This repo is an early, frozen prototype snapshot and is no longer maintained. The active project lives at [QuorumVaultXRPL/quorumvault](https://github.com/QuorumVaultXRPL/quorumvault).
+>
+> # QuorumVault
 
 ### An XRPL AI Risk Auditor & Circuit Breaker
 
